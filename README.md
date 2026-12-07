@@ -87,4 +87,4 @@ CI repeats these structural checks. Detector-side tests run in Gavel Studio beca
 
 ## License
 
-The rule and CE definitions and all datasets are released under the MIT-style license in [LICENSE](LICENSE), the same license as [Gavel Studio](https://github.com/Offensive-AI-Lab/gavel-studio). By contributing, you agree to release your contribution under that license.
+The rule and CE definitions and all datasets are released under the MIT License in [LICENSE](LICENSE), the same license as [Gavel Studio](https://github.com/Offensive-AI-Lab/gavel-studio). By contributing, you agree to release your contribution under that license.
